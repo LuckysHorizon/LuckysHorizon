@@ -1,4 +1,4 @@
-<a href="https://manikantaboda.online" target="_blank" rel="noopener noreferrer"><img src="./cards/hero.svg" width="100%" alt="Manikanta Boda, Full-Stack & Backend Engineer from Hyderabad" /></a>
+<a href="https://manikantaboda.in" target="_blank" rel="noopener noreferrer"><img src="./cards/hero.svg" width="100%" alt="Manikanta Boda, Full-Stack & Backend Engineer from Hyderabad" /></a>
 
 <a href="https://github.com/LuckysHorizon" target="_blank" rel="noopener noreferrer"><img src="./cards/graph.svg" width="100%" alt="GitHub contribution graph" /></a>
 
@@ -13,11 +13,11 @@
 <a href="https://github.com/LuckysHorizon" target="_blank" rel="noopener noreferrer"><img src="./cards/repo-3.svg" width="49.5%" alt="TravelBilling" /></a>
 <a href="https://github.com/LuckysHorizon/LocallyLearn" target="_blank" rel="noopener noreferrer"><img src="./cards/repo-4.svg" width="49.5%" alt="LocallyLearn" /></a>
 
-<a href="https://manikantaboda.online" target="_blank" rel="noopener noreferrer"><img src="./cards/stack.svg" width="100%" alt="Tech stack with logos" /></a>
+<a href="https://manikantaboda.in" target="_blank" rel="noopener noreferrer"><img src="./cards/stack.svg" width="100%" alt="Tech stack with logos" /></a>
 
-<a href="https://manikantaboda.online" target="_blank" rel="noopener noreferrer"><img src="./cards/certs.svg" width="100%" alt="Education and certifications" /></a>
+<a href="https://manikantaboda.in" target="_blank" rel="noopener noreferrer"><img src="./cards/certs.svg" width="100%" alt="Education and certifications" /></a>
 
-<a href="https://manikantaboda.online" target="_blank" rel="noopener noreferrer"><img src="./cards/portfolio.svg" width="100%" alt="Portfolio: manikantaboda.online" /></a>
+<a href="https://manikantaboda.in" target="_blank" rel="noopener noreferrer"><img src="./cards/portfolio.svg" width="100%" alt="Portfolio: manikantaboda.in" /></a>
 
 <a href="https://www.linkedin.com/in/manikanta-boda-01b301344/" target="_blank" rel="noopener noreferrer"><img src="./cards/connect-1.svg" width="24.25%" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/u/ManikantaBoda/" target="_blank" rel="noopener noreferrer"><img src="./cards/connect-2.svg" width="24.25%" alt="LeetCode" /></a>
