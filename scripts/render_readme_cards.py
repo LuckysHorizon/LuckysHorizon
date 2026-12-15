@@ -52,7 +52,7 @@ CERTS = [  # title, issuer, year, icon or monogram letter
     ("Cloud Computing", "NPTEL", "2025", "N"),
     ("Java: OOP, Data Structures and Algorithms", "Scaler", "2024", "S"),
 ]
-PORTFOLIO_URL = "manikantaboda.online"
+PORTFOLIO_URL = "manikantaboda.in"
 CONNECT = [  # title, handle, icon
     ("LinkedIn", "manikanta-boda", "linkedin"),
     ("LeetCode", "ManikantaBoda · 480+", "leetcode"),
